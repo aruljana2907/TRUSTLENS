@@ -1,0 +1,268 @@
+{
+  "who.int": {
+    "source_type": "government",
+    "credibility_score": 0.98,
+    "reason": "World Health Organization - United Nations specialized agency for international public health."
+  },
+  "cdc.gov": {
+    "source_type": "government",
+    "credibility_score": 0.96,
+    "reason": "US Centers for Disease Control and Prevention - official federal public health institute."
+  },
+  "nih.gov": {
+    "source_type": "government",
+    "credibility_score": 0.96,
+    "reason": "US National Institutes of Health - primary US government biomedical and public health research agency."
+  },
+  "fda.gov": {
+    "source_type": "government",
+    "credibility_score": 0.95,
+    "reason": "US Food and Drug Administration - federal agency regulating food safety, medications, and medical devices."
+  },
+  "diabetes.org": {
+    "source_type": "academic_or_hospital",
+    "credibility_score": 0.92,
+    "reason": "American Diabetes Association - leading authoritative health nonprofit dedicated to diabetes research and care."
+  },
+  "mohfw.gov.in": {
+    "source_type": "government",
+    "credibility_score": 0.92,
+    "reason": "Ministry of Health and Family Welfare - Government of India health ministry."
+  },
+  "nhs.uk": {
+    "source_type": "government",
+    "credibility_score": 0.95,
+    "reason": "National Health Service (UK) - publicly funded healthcare system providing evidence-based guidance."
+  },
+  "uvahealth.com": {
+    "source_type": "academic_or_hospital",
+    "credibility_score": 0.90,
+    "reason": "UVA Health - academic health system associated with the University of Virginia School of Medicine."
+  },
+  "mayoclinic.org": {
+    "source_type": "academic_or_hospital",
+    "credibility_score": 0.95,
+    "reason": "Mayo Clinic - top-ranked nonprofit academic medical center and clinical research organization."
+  },
+  "hopkinsmedicine.org": {
+    "source_type": "academic_or_hospital",
+    "credibility_score": 0.95,
+    "reason": "Johns Hopkins Medicine - world-renowned academic medical center and health enterprise."
+  },
+  "clevelandclinic.org": {
+    "source_type": "academic_or_hospital",
+    "credibility_score": 0.93,
+    "reason": "Cleveland Clinic - multispecialty academic medical center known for clinical excellence and research."
+  },
+  "harvard.edu": {
+    "source_type": "academic_or_hospital",
+    "credibility_score": 0.95,
+    "reason": "Harvard University - accredited Ivy League research university with high academic standards."
+  },
+  "stanford.edu": {
+    "source_type": "academic_or_hospital",
+    "credibility_score": 0.95,
+    "reason": "Stanford University - accredited global research university."
+  },
+  "asu.edu": {
+    "source_type": "academic_or_hospital",
+    "credibility_score": 0.88,
+    "reason": "Arizona State University - accredited public research institution."
+  },
+  "news.asu.edu": {
+    "source_type": "academic_or_hospital",
+    "credibility_score": 0.88,
+    "reason": "ASU News - official news and research communications portal of Arizona State University."
+  },
+  "reuters.com": {
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "reason": "Reuters - international news organization with rigorous fact-checking and editorial guidelines."
+  },
+  "apnews.com": {
+    "source_type": "news",
+    "credibility_score": 0.92,
+    "reason": "Associated Press - independent global news agency committed to factual reporting."
+  },
+  "bbc.com": {
+    "source_type": "news",
+    "credibility_score": 0.90,
+    "reason": "BBC - British public service broadcaster operating under Royal Charter editorial standards."
+  },
+  "thehindu.com": {
+    "source_type": "news",
+    "credibility_score": 0.86,
+    "reason": "The Hindu - major Indian national newspaper of record with established editorial review."
+  },
+  "nytimes.com": {
+    "source_type": "news",
+    "credibility_score": 0.88,
+    "reason": "The New York Times - prominent daily newspaper with extensive investigative journalism standards."
+  },
+  "theguardian.com": {
+    "source_type": "news",
+    "credibility_score": 0.86,
+    "reason": "The Guardian - independent global news organization overseen by the Scott Trust."
+  },
+  "washingtonpost.com": {
+    "source_type": "news",
+    "credibility_score": 0.88,
+    "reason": "The Washington Post - established national daily newspaper with professional editorial staff."
+  },
+  "ndtv.com": {
+    "source_type": "news",
+    "credibility_score": 0.80,
+    "reason": "NDTV - prominent Indian television and digital news network."
+  },
+  "indianexpress.com": {
+    "source_type": "news",
+    "credibility_score": 0.84,
+    "reason": "The Indian Express - major Indian daily newspaper known for investigative journalism."
+  },
+  "factcheck.afp.com": {
+    "source_type": "fact_checker",
+    "credibility_score": 0.96,
+    "reason": "AFP Fact Check - dedicated fact-checking bureau of Agence France-Presse, certified by the IFCN."
+  },
+  "snopes.com": {
+    "source_type": "fact_checker",
+    "credibility_score": 0.94,
+    "reason": "Snopes - pioneering independent fact-checking website researching folklore, rumors, and claims."
+  },
+  "newsmeter.in": {
+    "source_type": "fact_checker",
+    "credibility_score": 0.90,
+    "reason": "NewsMeter - IFCN-certified independent fact-checking and investigative platform in India."
+  },
+  "boomlive.in": {
+    "source_type": "fact_checker",
+    "credibility_score": 0.92,
+    "reason": "BOOM Live - IFCN-certified digital journalism initiative combating fake news and misinformation."
+  },
+  "altnews.in": {
+    "source_type": "fact_checker",
+    "credibility_score": 0.92,
+    "reason": "Alt News - non-profit Indian fact-checking website certified by the International Fact-Checking Network."
+  },
+  "politifact.com": {
+    "source_type": "fact_checker",
+    "credibility_score": 0.94,
+    "reason": "PolitiFact - Pulitzer Prize-winning non-partisan fact-checking media organization."
+  },
+  "factcheck.org": {
+    "source_type": "fact_checker",
+    "credibility_score": 0.94,
+    "reason": "FactCheck.org - nonpartisan, nonprofit consumer advocate for voters at the Annenberg Public Policy Center."
+  },
+  "healthline.com": {
+    "source_type": "health_media",
+    "credibility_score": 0.78,
+    "reason": "Healthline - digital health publisher with articles reviewed by clinicians, but supported by commercial ads."
+  },
+  "webmd.com": {
+    "source_type": "health_media",
+    "credibility_score": 0.76,
+    "reason": "WebMD - prominent consumer health portal with physician review, funded by advertising."
+  },
+  "medicalnewstoday.com": {
+    "source_type": "health_media",
+    "credibility_score": 0.78,
+    "reason": "Medical News Today - digital health information publisher with clinical review processes."
+  },
+  "everydayhealth.com": {
+    "source_type": "health_media",
+    "credibility_score": 0.74,
+    "reason": "Everyday Health - online consumer health and wellness publication with editorial review."
+  },
+  "nature.com": {
+    "source_type": "trade_publication",
+    "credibility_score": 0.98,
+    "reason": "Nature - top-tier international weekly journal publishing peer-reviewed scientific research."
+  },
+  "thelancet.com": {
+    "source_type": "trade_publication",
+    "credibility_score": 0.98,
+    "reason": "The Lancet - premier independent peer-reviewed international general medical journal."
+  },
+  "bmj.com": {
+    "source_type": "trade_publication",
+    "credibility_score": 0.95,
+    "reason": "BMJ (British Medical Journal) - high-impact peer-reviewed medical trade and research journal."
+  },
+  "ultrahuman.com": {
+    "source_type": "commercial",
+    "credibility_score": 0.45,
+    "reason": "Ultrahuman - commercial health tech company blog promoting proprietary wearable products."
+  },
+  "youtube.com": {
+    "source_type": "social_media",
+    "credibility_score": 0.25,
+    "reason": "YouTube - video sharing platform featuring user-generated content without centralized peer review."
+  },
+  "facebook.com": {
+    "source_type": "social_media",
+    "credibility_score": 0.20,
+    "reason": "Facebook - social networking site containing personal user posts with high risk of misinformation."
+  },
+  "x.com": {
+    "source_type": "social_media",
+    "credibility_score": 0.20,
+    "reason": "X (formerly Twitter) - microblogging platform with crowdsourced, unverified real-time user posts."
+  },
+  "twitter.com": {
+    "source_type": "social_media",
+    "credibility_score": 0.20,
+    "reason": "Twitter - microblogging service hosting user-generated commentary without editorial vetting."
+  },
+  "instagram.com": {
+    "source_type": "social_media",
+    "credibility_score": 0.20,
+    "reason": "Instagram - photo and video social platform dominated by user and influencer content."
+  },
+  "reddit.com": {
+    "source_type": "social_media",
+    "credibility_score": 0.25,
+    "reason": "Reddit - community forum platform driven by pseudonymous user-submitted posts and comments."
+  },
+  "quora.com": {
+    "source_type": "social_media",
+    "credibility_score": 0.25,
+    "reason": "Quora - community Q&A platform with crowd-sourced answers of varying accuracy and expertise."
+  },
+  "idf.org": {
+    "source_type": "academic_or_hospital",
+    "credibility_score": 0.9,
+    "reason": "International Diabetes Federation - global authoritative health organization and federation of national diabetes associations."
+  },
+  "uclahealth.org": {
+    "source_type": "academic_or_hospital",
+    "credibility_score": 0.9,
+    "reason": "UCLA Health - academic medical center and health system associated with the David Geffen School of Medicine at UCLA."
+  },
+  "johnmuirhealth.com": {
+    "source_type": "academic_or_hospital",
+    "credibility_score": 0.78,
+    "reason": "John Muir Health - regional not-for-profit healthcare system and hospital network."
+  },
+  "diabetesincontrol.com": {
+    "source_type": "trade_publication",
+    "credibility_score": 0.6,
+    "reason": "Diabetes In Control - clinical newsletter and trade publication for healthcare professionals treating diabetes."
+  },
+  "obesityaction.org": {
+    "source_type": "health_media",
+    "credibility_score": 0.65,
+    "reason": "Obesity Action Coalition - nonprofit patient advocacy organization providing evidence-based health education."
+  },
+  "rappler.com": {
+    "source_type": "fact_checker",
+    "credibility_score": 0.8,
+    "reason": "Rappler - IFCN-certified independent investigative journalism and fact-checking organization."
+  },
+  "medicaldialogues.in": {
+    "source_type": "news",
+    "credibility_score": 0.7,
+    "reason": "Medical Dialogues - specialized medical and healthcare news portal covering clinical research and healthcare updates."
+  }
+}
+

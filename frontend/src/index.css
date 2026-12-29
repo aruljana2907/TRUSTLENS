@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #060a12;
+    background-image: 
+      linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+    background-size: 32px 32px;
+    background-attachment: fixed;
+    color: #f1f5f9;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+}
+
+/* Forensic HUD depth and border glows */
+.hud-card {
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(255, 255, 255, 0.1), inset 0 1px 0 0 rgba(255, 255, 255, 0.12);
+}
+
+.hud-glow-rose {
+  box-shadow: 0 0 40px -10px rgba(239, 68, 68, 0.38), 0 20px 40px -15px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(244, 63, 94, 0.35), inset 0 1px 0 0 rgba(255, 255, 255, 0.15);
+}
+
+.hud-glow-emerald {
+  box-shadow: 0 0 40px -10px rgba(16, 185, 129, 0.38), 0 20px 40px -15px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(16, 185, 129, 0.35), inset 0 1px 0 0 rgba(255, 255, 255, 0.15);
+}
+
+.hud-glow-amber {
+  box-shadow: 0 0 40px -10px rgba(245, 158, 11, 0.38), 0 20px 40px -15px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(245, 158, 11, 0.35), inset 0 1px 0 0 rgba(255, 255, 255, 0.15);
+}
+
+/* Primary Button Light-Emitting Glow */
+.hud-btn-primary {
+  box-shadow: 0 0 28px -4px rgba(244, 63, 94, 0.65), 0 8px 20px -4px rgba(0, 0, 0, 0.7);
+  border: 1px solid rgba(251, 113, 133, 0.45);
+}
+
+.hud-btn-primary:hover:not(:disabled) {
+  box-shadow: 0 0 42px -2px rgba(244, 63, 94, 0.9), 0 10px 25px -4px rgba(0, 0, 0, 0.85);
+  border: 1px solid rgba(251, 113, 133, 0.75);
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0f1d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e2942;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2a395c;
+}
+
+/* Animations */
+@keyframes pulse-subtle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.animate-pulse-subtle {
+  animation: pulse-subtle 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
